@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Home - Example Company",
+    "url": "https://example.com",
+    "content": "Welcome to Example Company. We provide innovative solutions for businesses worldwide. Our mission is to simplify complex processes and deliver exceptional value to our customers. Founded in 2020, we have grown to serve thousands of clients across various industries.",
+    "scraped_at": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "title": "Pricing Plans - Example Company",
+    "url": "https://example.com/pricing",
+    "content": "Choose the perfect plan for your needs. Starter Plan: $9/month - Perfect for individuals and small teams. Professional Plan: $29/month - Advanced features for growing businesses. Enterprise Plan: $99/month - Full-featured solution for large organizations. All plans include 24/7 support and free onboarding.",
+    "scraped_at": "2024-01-01T00:00:00.000Z",
+    "parent": "https://example.com"
+  },
+  {
+    "title": "Contact Us - Example Company",
+    "url": "https://example.com/contact",
+    "content": "Get in touch with our team. Email: support@example.com. Phone: +1 (555) 123-4567. Office: 123 Business St, Tech City, TC 12345. Business Hours: Monday-Friday 9AM-6PM PST. We typically respond to emails within 2 hours during business days.",
+    "scraped_at": "2024-01-01T00:00:00.000Z",
+    "parent": "https://example.com"
+  },
+  {
+    "title": "API Documentation - Example Company",
+    "url": "https://example.com/docs/api",
+    "content": "Complete API reference for developers. Authentication: Use API keys for secure access. Endpoints: REST API with JSON responses. Rate Limits: 1000 requests per hour. SDKs available for Python, JavaScript, and PHP. Code examples and interactive testing environment included.",
+    "scraped_at": "2024-01-01T00:00:00.000Z",
+    "parent": "https://example.com/docs"
+  },
+  {
+    "title": "Getting Started Guide - Example Company",
+    "url": "https://example.com/docs/getting-started",
+    "content": "Quick start guide for new users. Step 1: Create your account and verify email. Step 2: Complete your profile setup. Step 3: Choose your subscription plan. Step 4: Integrate with your existing tools. Step 5: Invite team members. Tutorial videos and sample projects available.",
+    "scraped_at": "2024-01-01T00:00:00.000Z",
+    "parent": "https://example.com/docs"
+  }
+]
